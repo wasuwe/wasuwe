@@ -1,6 +1,6 @@
 ### Hi, I'm Wasu 👋
 
-Full-stack developer in Thailand. I build web systems for manufacturing — production planning, material control and machine monitoring and small products on the side.
+Full-stack developer in Thailand. I build web systems for manufacturing production planning, material control and machine monitoring and small products on the side.
 
 **Main stack:** C# / ASP.NET (Core, MVC, Web Forms) · Go · React + TypeScript · PostgreSQL · SQL Server · Docker · GitHub Actions
 
